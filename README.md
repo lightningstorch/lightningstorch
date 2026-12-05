@@ -11,11 +11,11 @@ Most of what I build is backend code or runs on edge devices. I also run the ser
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/fig-thesis-dark.svg"><img align="left" width="112" src="assets/fig-thesis-light.svg" alt=""></picture>**Multi-camera person tracking**<br>
 My thesis asks how reliably a person's path can be reconstructed across several cameras when biometric data is only used where appearance alone is not enough.<br>
-<sub>Master's thesis · builds on the prototype below</sub><br clear="left">
+<sub>Master's thesis · runs on the prototype below</sub><br clear="left">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/fig-prototype-dark.svg"><img align="left" width="112" src="assets/fig-prototype-light.svg" alt=""></picture>**Distributed multi-camera tracking prototype**<br>
 One device engine per camera detects and tracks people, then sends tracklets with appearance embeddings (no images) to a backend that matches them across cameras.<br>
-<sub>Major Project at JKU, the software base for the thesis · Python, PyTorch, FastAPI, SQLite</sub><br clear="left">
+<sub>Software for my Master's thesis · Python, PyTorch, FastAPI, SQLite</sub><br clear="left">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/fig-refismart-dark.svg"><img align="left" width="112" src="assets/fig-refismart-light.svg" alt=""></picture>**[Refismart](https://refismart.app)**<br>
 An iOS app for keeping track of the pantry and the groceries. It reads receipts with OCR and syncs through a Supabase instance I host myself.<br>
